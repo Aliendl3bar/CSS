@@ -1,0 +1,13 @@
+button {
+  background-color: #e74c3c;
+  border: none;
+  padding: 10px 20px;
+  color: white;
+  border-radius: 5px;
+  transition: background-color 0.3s ease;
+}
+button:hover {
+  background-color: rgb(175, 132, 127);
+}
+
+/*# sourceMappingURL=style.css.map */

@@ -1,0 +1,32 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+}
+
+main {
+  display: flex;
+}
+
+section {
+  flex: 2;
+  background: #8ac9f4;
+  padding: 20px;
+}
+
+aside {
+  flex: 1;
+  background: #264c66;
+  padding: 20px;
+}
+
+/* Media Query pour écrans <= 768px */
+@media (max-width: 768px) {
+  main {
+    flex-direction: column;
+  }
+
+  section, aside {
+    flex: none;
+    width: 100%;
+  }
+}

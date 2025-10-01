@@ -1,0 +1,15 @@
+body{
+    font-family: Arial, sans-serif;
+    background-color: #d4c3ae;
+    margin: 20px;
+}
+
+.container {
+    border: 2px solid rgb(67, 14, 112);
+    color: salmon;
+    padding: 20px;
+    background-color: #f9f4e9;
+    width: 60%;
+    margin: 20% auto;
+    text-align: center;
+}

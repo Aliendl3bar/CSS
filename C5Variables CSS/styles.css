@@ -1,0 +1,22 @@
+:root{
+    --primary-color: #3498db;
+    --text-color : white;
+    --spacing: 10px;
+    --border : 5px
+}
+
+body{
+    font-family: Arial, sans-serif;
+    background-color: #d4c3ae;
+    margin: 0;
+    padding: var(--spacing);
+}
+
+button{
+    background-color: var(--primary-color);
+    color: var(--text-color);
+    border: none;
+    padding: var(--spacing);
+    cursor: pointer;
+    border-radius: var(--border);
+}
